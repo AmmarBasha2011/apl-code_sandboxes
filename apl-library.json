@@ -1,0 +1,20 @@
+{
+  "name": "code_sandboxes",
+  "package": "code_sandboxes",
+  "version": "1.0.0",
+  "title": "مكتبة code_sandboxes — مكتبة code_sandboxes للغة APL للغة APL",
+  "description": "مكتبة code_sandboxes للغة APL. كلمات عربية للغة APL تلف حزمة code_sandboxes.",
+  "entry": "code_sandboxes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "code_sandboxes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "code_sandboxes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-code_sandboxes"
+}
