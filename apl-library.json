@@ -3,7 +3,7 @@
  "package": "code_sandboxes",
  "version": "1.0.0",
  "title": "مكتبة code_sandboxes للغة APL",
- "description": "مكتبة code_sandboxes للغة APL. كلمات عربية للغة APL تلف حزمة code_sandboxes.",
+ "description": "بيئات معزولة لتشغيل الكود بأسماء عربية: إنشاء الصندوق وتسميته.",
  "entry": "code_sandboxes_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
